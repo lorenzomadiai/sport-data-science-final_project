@@ -1,0 +1,19 @@
+SERIE A
+Total goals conceded: 746.0
+Total goals conceded in maximum 10 seconds from losing possession: 371
+matches 380
+ball loss events  96872
+
+
+PREMIER LEAGUE
+Total goals conceded in maximum 10 seconds from losing possession: 384
+Total goals conceded: 791
+matches 380
+ball loss events 101141
+
+
+LIGA SPAGNOLA
+Total goals conceded in maximum 10 seconds from losing possession: 361
+Total goals conceded: 772
+matches 380
+ball loss events 95758
